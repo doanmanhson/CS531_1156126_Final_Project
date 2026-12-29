@@ -1,0 +1,21 @@
+# Whitelist: ignore everything, then allow the project's own files only.
+/*
+!/.gitignore
+!/README.md
+!/run_project.m
+!/ur3_params.m
+!/requirements.txt
+!/stages/
+!/simulink/
+!/gui/
+!/tests/
+!/Dataset/
+/Dataset/*
+!/Dataset/dataset_02052023.csv
+
+# generated files inside allowed folders
+__pycache__/
+*.pyc
+slprj/
+*.slxc
+*.asv

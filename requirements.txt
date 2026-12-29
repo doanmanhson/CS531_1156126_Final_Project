@@ -1,0 +1,6 @@
+# Python part of the UR3 project (stage s5 benchmark, s4 SciPy cross-check)
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
